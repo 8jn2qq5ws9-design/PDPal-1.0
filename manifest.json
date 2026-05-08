@@ -1,0 +1,8 @@
+{
+  "name": "PD Pal",
+  "short_name": "PDPal",
+  "start_url": ".",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb"
+}
